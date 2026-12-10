@@ -33,11 +33,12 @@ jobs:
       - name: Push the Image to AWS ECR
         run: |
           docker push 199618931425.dkr.ecr.eu-north-1.amazonaws.com/pseb-images:latest
-
-      # - name: Revisions on ECS with Updated Docker Images
-      #   uses: aws-actions/amazon-ecs-deploy-task-definition@v1
-      #   with:
-      #     task-definition: ecs-task.json
-      #     service: node-app-srv-1
-      #     cluster: node-app-dev
-      #     wait-for-service-stability: true
+      
+      
+      - name: Revisions on ECS with Updated Docker Images
+        uses: aws-actions/amazon-ecs-deploy-task-definition@v1
+        with:
+          task-definition: ecs-task.json
+          service: node-app-srv-1
+          cluster: node-app-dev
+          wait-for-service-stability: true
