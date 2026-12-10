@@ -39,6 +39,6 @@ jobs:
         uses: aws-actions/amazon-ecs-deploy-task-definition@v1
         with:
           task-definition: ecs-task.json
-          service: node-app-srv-1
+          service: node-app-tasks-service-m9nzo3vh
           cluster: node-app-dev
           wait-for-service-stability: true
