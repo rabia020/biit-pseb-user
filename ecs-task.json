@@ -1,16 +1,17 @@
+
 {
   "family": "node-app-tasks",
   "networkMode": "awsvpc",
-  "executionRoleArn": "arn:aws:iam::559050236729:role/ecsTaskExecutionRole",
+  "taskRoleArn": "arn:aws:iam::199618931425:role/FirstRole",
+  "executionRoleArn": "arn:aws:iam::199618931425:role/pseb-ecs-task-role",
   "containerDefinitions": [
     {
       "name": "node-web-app",
-      "image": "559050236729.dkr.ecr.us-east-1.amazonaws.com/dev/nodeimages:latest",
+      "image": "199618931425.dkr.ecr.eu-north-1.amazonaws.com/pseb-images:latest",
       "essential": true,
       "portMappings": [
         {
           "containerPort": 8080,
-          "hostPort": 8080,
           "protocol": "tcp"
         }
       ]
