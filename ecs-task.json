@@ -2,12 +2,11 @@
 {
   "family": "node-app-tasks",
   "networkMode": "awsvpc",
-  "taskRoleArn": "arn:aws:iam::199618931425:role/FirstRole",
-  "executionRoleArn": "arn:aws:iam::199618931425:role/pseb-ecs-task-role",
+  "executionRoleArn": "arn:aws:iam::199618931425:role/node-js-role",
   "containerDefinitions": [
     {
-      "name": "node-web-app",
-      "image": "199618931425.dkr.ecr.eu-north-1.amazonaws.com/pseb-images:latest",
+      "name": "Main",
+      "image": "199618931425.dkr.ecr.ap-southeast-2.amazonaws.com/new-repository:latest",
       "essential": true,
       "portMappings": [
         {
@@ -18,6 +17,6 @@
     }
   ],
   "requiresCompatibilities": ["FARGATE"],
-  "cpu": "512",
-  "memory": "1024"
+  "cpu": "1024",
+  "memory": "2048"
 }
