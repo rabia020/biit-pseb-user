@@ -35,10 +35,4 @@ jobs:
           docker push 199618931425.dkr.ecr.ap-southeast-2.amazonaws.com/new-repository:latest
       
       
-      - name: Revisions on ECS with Updated Docker Images
-        uses: aws-actions/amazon-ecs-deploy-task-definition@v1
-        with:
-          task-definition: ecs-task.json
-          service: node-app-tasks-service-m9nzo3vh
-          cluster: node-app-dev
-          wait-for-service-stability: true
+     
